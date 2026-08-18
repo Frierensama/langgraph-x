@@ -1,0 +1,2 @@
+Langchain - an framework to develop llm based applications.
+Langgraph - an orchestration framework to build stateful, complex, eventdriven workflows using llms

@@ -1,0 +1,64 @@
+{
+    "Autonomy":{
+        "means":[
+            "decision making",
+            "action"
+        ],
+        "control":[
+            "permission-scope",
+            "human-in-the-loop",
+            "human override",
+            "Guardrails"
+        ]
+    },
+    "Goal-Oriented":{
+        "means":[
+            "direction",
+            "constraints"
+        ],
+        "control":[
+            "human override"
+        ]
+    },
+    "Planning":{
+        "means":[
+            "steps to acheive goal",
+            "evaluate"
+        ],
+        "control":[
+            "human-in-the-loop",
+            "predefined"
+        ]
+    },
+    "Reasoning":{
+        "means":[
+            "interpret",
+            "conclude",
+            "decide"
+        ],
+        "control":[
+            "Guardrails"
+        ],
+        "when":[
+            "Planning",
+            "execution"
+        ]
+    },
+    "Adaptability":{
+        "means":[
+            "circumstances"
+        ]
+    },
+    "Context Awareness":{
+        "means":[ 
+            "understand",
+            "retain progress",
+            "utilize information",
+            "memory"
+        ],
+        "control":[
+            "Guardrails",
+            "user preferences"
+        ]
+    }
+}

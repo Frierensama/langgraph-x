@@ -1,0 +1,37 @@
+{
+    "Brain":{
+        "LLM":[
+            "goal interpret",
+            "planning",
+            "reasoning",
+            "tool selection",
+            "communication"
+        ]
+    },
+    "Orchestrator":{
+        "Langgraph":[
+            "task sequence",
+            "conditional routing",
+            "retry logic",
+            "loop iteration",
+            "delegation"
+        ]
+    },
+    "Tools":[
+        "External Action",
+        "API calls",
+        "Service Conn and Usage"
+    ],
+    "Memory":[
+        "Short-term --session",
+        "Long-Term --major-goal-decision-convo",
+        "State Tracking"
+    ],
+    "Supervisor":{
+        "HITL":[
+            "permission",
+            "edge case",
+            "Guardrail enforcement "
+        ]
+    }
+}
