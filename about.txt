@@ -1,2 +1,8 @@
 Langchain - an framework to develop llm based applications.
 Langgraph - an orchestration framework to build stateful, complex, eventdriven workflows using llms
+
+graph - Goal - breakdown as -> nodes[task] | edges[order] 
+state - data required in workflow
+
+persistence - save and restore [state] of workflow over time.
+
